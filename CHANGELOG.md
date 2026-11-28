@@ -3,6 +3,22 @@
 Formato: o que muda para quem usa. Datas só onde o histórico do código as confirma (o repositório do código começa em 24/10/2026;
 as versões 0.1 a 0.3 são anteriores a ele).
 
+## 0.11.0 (28/11/2026)
+- **O canvas virou a banda.** Cada agente é um músico (a arte nova, com 22 instrumentos; o Maestro é o regente) e o canvas mostra só os
+  músicos e as setas de mensagem. Clique num músico para abrir o painel dele: à esquerda o **kit** (a CLI, a partitura .md com o papel do
+  agente e a estante de pastas, onde um clique troca entre escrita e consulta) e à direita o terminal.
+- **Formas da banda.** No topo do canvas escolha Orquestra, Círculo, Pódio ou Livre; os músicos se arrumam em volta do Maestro, por naipe.
+  Ao criar o Maestro você já escolhe a forma, e agentes novos entram nela.
+- **O kit anda com o agente.** Excluir, copiar e colar ou mudar o agente de andar leva junto a partitura e as pastas que só ele usa.
+- **Setas retas entre músicos.** As setas automáticas agora vão em linha reta de um círculo ao outro, sem os degraus de antes, e não passam
+  por cima do nome. Setas que você ajustou à mão continuam como estão.
+- **Links do terminal clicáveis.** Um clique num link abre no navegador, inclusive o link de login que o Antigravity quebra em várias linhas.
+- **Antigravity no Linux guarda o login.** Antes o agente pedia para entrar toda vez, porque não alcançava o chaveiro do sistema; agora o
+  login fica salvo e o navegador abre sozinho.
+- Barra de cima mais enxuta: a pílula mostra "N agentes" e só os números que não são zero.
+- Não conferido: o login do Antigravity num Linux de verdade (não havia Antigravity para Linux no teste) e a banda com agentes rodando no
+  app instalado (conferida no modo web e no app de desenvolvimento).
+
 ## 0.10.7 (27/11/2026)
 - **OpenCode usa as suas configurações e os seus logins.** Antes cada agente OpenCode abria "zerado", sem os provedores da sua
   configuração e sem os logins (era preciso conectar, por exemplo, a DeepSeek em cada agente). Agora cada agente recebe a sua configuração
