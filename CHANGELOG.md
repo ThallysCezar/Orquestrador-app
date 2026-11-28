@@ -3,6 +3,22 @@
 Formato: o que muda para quem usa. Datas só onde o histórico do código as confirma (o repositório do código começa em 24/10/2026;
 as versões 0.1 a 0.3 são anteriores a ele).
 
+## 0.13.0 (28/11/2026)
+- **A estante agora fica embaixo do músico.** Cada músico vira uma coluna (o círculo, o nome e a estante logo abaixo), e a banda inteira
+  cabe na tela: com o Maestro e 5 agentes, todos ficam numa fileira só, em arco.
+- **Estante mini mais enxuta.** Mostra o estado como uma dinâmica de partitura (f trabalhando, p ocioso, *tacet* parado, a fermata
+  quando ele espera você), há quanto tempo está assim e as 3 últimas linhas do terminal. Um clique abre a estante grande, com o terminal de
+  verdade. Quando o agente espera você, a estante fica amarela com o botão "Ver e responder".
+- **Aumentar sem atropelar.** A estante grande abre embaixo do músico e cresce para os dois lados; os vizinhos só se afastam, a banda não
+  muda de forma.
+- **Modo "Tocando" no botão Pedestal** (Nenhum, Maestro, Tocando, Todos): o Maestro fica sempre com a estante, e os outros só aparecem com
+  a deles enquanto estão trabalhando, esperando você ou com erro (e por mais 15 segundos depois de parar, para dar tempo de ler o fim).
+  Quem está parado fica só com o músico; passe o mouse no estado dele para ver o que fez por último, e clique para fixar a estante à vista
+  (o alfinete na estante e o botão direito também fixam ou soltam).
+- **Setas mais discretas.** As linhas entre os músicos ficaram retas, finas e apagadas, passando por baixo das estantes.
+- **"Ajustar à tela" não corta mais as estantes.**
+- Não conferido: Claude Code, Antigravity e OpenCode rodando de verdade no modo "Tocando" (conferido com um terminal comum).
+
 ## 0.12.0 (28/11/2026)
 - **Pedestal: o terminal ao vivo no canvas.** Cada músico pode ter uma estante de partitura ao lado, com o terminal do agente rodando ao
   vivo, para acompanhar o que cada um faz (e intervir: dá para clicar, rolar e digitar ali) sem abrir o painel. A estante mostra o nome e o
