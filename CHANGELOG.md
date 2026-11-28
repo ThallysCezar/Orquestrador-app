@@ -3,6 +3,19 @@
 Formato: o que muda para quem usa. Datas só onde o histórico do código as confirma (o repositório do código começa em 24/10/2026;
 as versões 0.1 a 0.3 são anteriores a ele).
 
+## 0.12.0 (28/11/2026)
+- **Pedestal: o terminal ao vivo no canvas.** Cada músico pode ter uma estante de partitura ao lado, com o terminal do agente rodando ao
+  vivo, para acompanhar o que cada um faz (e intervir: dá para clicar, rolar e digitar ali) sem abrir o painel. A estante mostra o nome e o
+  estado, e tem botões para copiar o texto do terminal, abrir no painel do músico e guardar o pedestal. Dá para aumentar pelo canto.
+- **Botão "Pedestal" na barra da banda:** Nenhum, Maestro (só o do Maestro) ou Todos, para o andar inteiro; em "Todos", agentes novos já
+  chegam com o deles. Para um músico só, use o botão direito nele: "Abrir terminal no pedestal" ou "Guardar o pedestal".
+- Com pedestais abertos pelo botão da barra, a forma da banda se rearruma para as estantes não cobrirem os vizinhos.
+- Cada agente tem um terminal só: enquanto o painel do músico estiver aberto, o terminal fica no painel e o pedestal avisa; ao fechar o
+  painel, ele volta para a estante.
+- O estado embaixo do nome de cada músico agora aparece numa pílula.
+- Não conferido: Claude Code, Antigravity e OpenCode rodando dentro do pedestal (a estante tem cerca de 60 colunas; se ficar apertado,
+  aumente pelo canto). Conferido com terminais comuns no app de desenvolvimento.
+
 ## 0.11.0 (28/11/2026)
 - **O canvas virou a banda.** Cada agente é um músico (a arte nova, com 22 instrumentos; o Maestro é o regente) e o canvas mostra só os
   músicos e as setas de mensagem. Clique num músico para abrir o painel dele: à esquerda o **kit** (a CLI, a partitura .md com o papel do
