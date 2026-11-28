@@ -3,6 +3,23 @@
 Formato: o que muda para quem usa. Datas só onde o histórico do código as confirma (o repositório do código começa em 24/10/2026;
 as versões 0.1 a 0.3 são anteriores a ele).
 
+## 0.10.7 (27/11/2026)
+- **OpenCode usa as suas configurações e os seus logins.** Antes cada agente OpenCode abria "zerado", sem os provedores da sua
+  configuração e sem os logins (era preciso conectar, por exemplo, a DeepSeek em cada agente). Agora cada agente recebe a sua configuração
+  global (`~/.config/opencode`), e na versão 2.x os logins são copiados do seu OpenCode ao abrir o terminal. O servidor do Orquestra, as
+  permissões e os plugins continuam sendo os do app. Chaves que existem só em variáveis de ambiente ainda não passam para o agente.
+- **Agentes do Maestro em círculo.** Os agentes que o Maestro pede (`request_agent`) agora nascem ao redor dele, em vez de numa fila que
+  crescia para a direita sem fim.
+- **Lista de agentes.** Clique na pílula "N agentes" na barra de cima (ou Ctrl+Shift+A) para abrir uma lista recolhível com todos os
+  agentes, de todos os andares, com o estado de cada um e quem espera você. Clicar num agente leva até ele no canvas. A lista fica fechada
+  por padrão: o canvas continua sendo o principal. (Antes essa pílula abria o Git & Worktrees, que segue no botão ao lado.)
+- **Agente em círculo.** Um terminal pode ser recolhido num círculo com um músico (violino, piano, trompete, harpa e outros; o Maestro é o
+  regente). O anel mostra o estado: gira enquanto trabalha e pisca em amarelo quando espera você. O terminal continua rodando e volta com
+  dois cliques. Recolha pelo clique direito, pelo painel "Editar terminal" (onde se escolhe o músico) ou pela lista de agentes ("Recolher o
+  andar em círculos"). O regente balança a batuta quando despacha uma tarefa.
+- Não conferido: o OpenCode com a conta DeepSeek real (testado com uma chave falsa) e o modo em círculo com agentes rodando no app instalado
+  (a tela foi conferida no modo web).
+
 ## 0.10.6 (14/11/2026)
 - **O Maestro pode pedir agentes novos.** Quando falta alguém para o trabalho, o Maestro usa a ferramenta `request_agent`: ela **não cria
   nada**, só aparece um cartão "Novo agente" em "Aguardando por mim", com a CLI, as pastas e o briefing. Ao clicar em **Criar agente**, o app cria
